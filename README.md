@@ -1,5 +1,6 @@
 # 💫 About Me:
 🌱 I’m currently working on a backend dev course<br>⚡ Fun fact - I love photography
+🗣️ English, Spanish, French and German
 
 
 # 💻 Tech Stack:
