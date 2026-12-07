@@ -1,5 +1,5 @@
 # 💫 About Me:
-🌱 I’m currently working on a backend dev course<br>⚡ Fun fact - I love photography
+🌱 I’m currently working on a backend dev course<br>⚡ Fun fact - I love photography<br>
 🗣️ English, Spanish, French and German
 
 
